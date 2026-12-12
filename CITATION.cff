@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use wireless-link-intelligence-system, please cite it as below."
+type: software
+title: "Wireless Link Intelligence System"
+abstract: "Production-discipline reference for physical-layer AI: classical QPSK baseband simulator with deterministic BER sweeps, ML link estimators on a held-out split, ONNX export, and a Jetson benchmark template."
+authors:
+  - family-names: Edeh
+    given-names: Obinna
+repository-code: "https://github.com/obiedeh/wireless-link-intelligence-system"
+url: "https://obiedeh.github.io/wireless-link-intelligence-system/reports/dashboard.html"
+license: MIT
+version: 1.0.0
+date-released: 2026-05-21
+keywords:
+  - QPSK
+  - link estimation
+  - ONNX
+  - 3GPP TR 38.901
+references:
+  - type: standard
+    title: "Study on channel model for frequencies from 0.5 to 100 GHz"
+    authors:
+      - name: "3rd Generation Partnership Project (3GPP)"
+    number: "TR 38.901"
+    url: "https://portal.3gpp.org/desktopmodules/Specifications/SpecificationDetails.aspx?specificationId=3173"
